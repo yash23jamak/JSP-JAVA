@@ -1,4 +1,18 @@
 {
   "$schema": "../schema/scenarios.schema.json",
-  "entries": []
+  "entries": [
+    {
+      "id": "learned-tkt-1011",
+      "label": "Known defect: change logo name from \"Doctor Patient portal\" to \"DPP-BHI\"",
+      "expected": "Matched to the learned playbook",
+      "ticket": {
+        "title": "change logo name from \"Doctor Patient portal\" to \"DPP-BHI\"",
+        "description": "change logo name from \"Doctor Patient portal\" to \"DPP-BHI\"",
+        "service": "General",
+        "impact": "low"
+      },
+      "source": "learned from TKT-1011",
+      "draft": true
+    }
+  ]
 }

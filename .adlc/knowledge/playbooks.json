@@ -1,4 +1,35 @@
 {
   "$schema": "../schema/playbooks.schema.json",
-  "entries": []
+  "entries": [
+    {
+      "id": "FX-TKT-1011",
+      "slug": "change-logo-name-from-doctor-patient-portal-to-dpp",
+      "title": "change logo name from \"Doctor Patient portal\" to \"DPP-BHI\"",
+      "component": null,
+      "service": "General",
+      "knowledgeArticle": "KB-TKT-1011",
+      "risk": "standard",
+      "classification": "bug-fix",
+      "keywords": [
+        "change",
+        "logo",
+        "name",
+        "doctor",
+        "patient",
+        "portal"
+      ],
+      "symptoms": [
+        "change logo name from \"doctor patient portal\" to \"dpp-bhi\""
+      ],
+      "probableCause": "fixed",
+      "commitScope": ".gitignore",
+      "commitSubject": "add ADLC manifest, knowledge-pack format and drafts",
+      "patches": [],
+      "files": [
+        ".gitignore"
+      ],
+      "source": "learned from TKT-1011 (commit d7ec2de5, resolved by jamaklal tak)",
+      "draft": true
+    }
+  ]
 }
