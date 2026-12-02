@@ -1,4 +1,16 @@
 {
   "$schema": "../schema/articles.schema.json",
-  "entries": []
+  "entries": [
+    {
+      "id": "KB-TKT-1011",
+      "title": "Known error: change logo name from \"Doctor Patient portal\" to \"DPP-BHI\"",
+      "kind": "known-error",
+      "service": "General",
+      "summary": "fixed",
+      "ticket": "TKT-1011",
+      "fix": "d7ec2de5",
+      "updated": "2026-12-02",
+      "source": "learned from TKT-1011"
+    }
+  ]
 }
